@@ -93,16 +93,6 @@ Show Student Details
 
 ---
 
-## Ideas for improvement
-
-- Write `modifyStudent()` and `deleteStudent()` (a delete usually copies all other records into a temporary file, then replaces the old file).
-- Add a `return` after the "File Not Found" message in `showStudent()` and `searchStudent()`.
-- Limit the input length, for example with `scanf("%9[^\n]", S.S_ID);`.
-- Check for a repeated ID before saving.
-- Use `int main()` instead of `void main()` to follow the standard.
-
----
-
 ## Author
 
 Student project for the C programming assignment, BCA 1st Semester.
